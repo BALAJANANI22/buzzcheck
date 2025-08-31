@@ -1,0 +1,13 @@
+# Core dependencies
+streamlit
+streamlit-lottie
+joblib
+scikit-learn
+pandas
+numpy
+beautifulsoup4
+requests
+lxml
+
+# Optional but useful
+python-dotenv
